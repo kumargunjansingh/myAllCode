@@ -1,0 +1,26 @@
+package String;
+
+public class Main {  
+	public static void main(String[] args) 
+	{
+		
+		System.out.println("Main method started");
+		String str1= new String();
+		String str2 = new String("Programmer");
+		String str3 = new String("Programmer");
+		System.out.println(str1);
+		System.out.println(str2);
+		System.out.println(str3);
+		
+		int n1 = str1.hashCode();
+		int n2 = str2.hashCode();
+		int n3 = str3.hashCode();
+		
+		System.out.println(n1);
+		System.out.println(n1);
+		System.out.println(n3);
+		
+		
+	}
+
+}
